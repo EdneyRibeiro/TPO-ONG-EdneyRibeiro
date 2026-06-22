@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bauklötze – Voluntariado</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-contenedor">
+      <div class="logo">
+        <a href="index.html">BAUKL<span>Ö</span>TZE</a>
+        <small>Apoyo Psicológico · Personas Refugiadas</small>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="mision.html">Nuestra Misión</a></li>
+          <li><a href="programas.html">Programas</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="historias.html">Historias</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+          <li class="nav-donar"><a href="donar.html">Donar</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="banner-pagina">
+    <div class="contenedor">
+      <span class="etiqueta-blanca"><i class="fa-solid fa-hand-holding-heart"></i> Sumate</span>
+      <h1>Voluntariado</h1>
+      <p>Tu tiempo y compromiso pueden transformar la vida de alguien que lo perdió todo.</p>
+    </div>
+  </div>
+
+  <!-- QUÉ OFRECEMOS -->
+  <section class="seccion-gris">
+    <div class="contenedor">
+      <div class="encabezado-seccion">
+        <span class="etiqueta"><i class="fa-solid fa-gift"></i> Qué te ofrecemos</span>
+        <h2>Por qué ser voluntario/a en Bauklötze</h2>
+      </div>
+      <div class="grilla-3">
+        <div class="tarjeta">
+          <div class="tarjeta-icono"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Capacitación certificada</h3>
+          <p>Programa de 60 horas en primeros auxilios psicológicos, escucha activa
+             y abordaje intercultural. Con certificación internacional.</p>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-icono"><i class="fa-solid fa-clock"></i></div>
+          <h3>Compromiso flexible</h3>
+          <p>Desde 4 horas semanales, en modalidad presencial o remota.
+             Podés adaptar tu participación a tu disponibilidad real.</p>
+        </div>
+        <div class="tarjeta">
+          <div class="tarjeta-icono"><i class="fa-solid fa-shield-heart"></i></div>
+          <h3>Supervisión continua</h3>
+          <p>Un equipo de psicólogos acompaña y contiene a cada voluntario/a
+             para evitar el desgaste por empatía.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULARIO E INFO -->
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <div class="voluntariado-layout">
+
+        <!-- Info -->
+        <div class="voluntariado-info">
+          <span class="etiqueta"><i class="fa-solid fa-list-check"></i> Requisitos</span>
+          <h2>¿Quiénes pueden anotarse?</h2>
+          <p>
+            No es necesario tener formación en psicología. Buscamos personas comprometidas,
+            empáticas y dispuestas a aprender. Contamos con roles para distintos perfiles.
+          </p>
+
+          <div class="lista-beneficios">
+            <div class="beneficio">
+              <div class="beneficio-icono"><i class="fa-solid fa-user-check"></i></div>
+              <div>
+                <h4>Apoyo directo</h4>
+                <p>Acompañamiento en sesiones grupales, talleres y actividades presenciales.</p>
+              </div>
+            </div>
+            <div class="beneficio">
+              <div class="beneficio-icono"><i class="fa-solid fa-laptop"></i></div>
+              <div>
+                <h4>Soporte remoto</h4>
+                <p>Traducción, administración, comunicación y soporte técnico desde casa.</p>
+              </div>
+            </div>
+            <div class="beneficio">
+              <div class="beneficio-icono"><i class="fa-solid fa-paintbrush"></i></div>
+              <div>
+                <h4>Arte y talleres</h4>
+                <p>Si tenés habilidades artísticas, podés facilitarlas como herramienta terapéutica.</p>
+              </div>
+            </div>
+            <div class="beneficio">
+              <div class="beneficio-icono"><i class="fa-solid fa-megaphone"></i></div>
+              <div>
+                <h4>Comunicación</h4>
+                <p>Redes sociales, diseño gráfico, redacción y difusión de nuestros programas.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="form-card">
+          <h3>Formulario de inscripción</h3>
+
+          <div id="form-voluntariado">
+
+            <div class="form-fila">
+              <div class="grupo">
+                <label for="vol-nombre">Nombre *</label>
+                <input type="text" id="vol-nombre" name="nombre" placeholder="Tu nombre" />
+              </div>
+              <div class="grupo">
+                <label for="vol-apellido">Apellido *</label>
+                <input type="text" id="vol-apellido" name="apellido" placeholder="Tu apellido" />
+              </div>
+            </div>
+
+            <div class="grupo">
+              <label for="vol-email">Correo electrónico *</label>
+              <input type="email" id="vol-email" name="email" placeholder="tu@correo.com" />
+            </div>
+
+            <div class="grupo">
+              <label for="vol-pais">País de residencia *</label>
+              <select id="vol-pais" name="pais">
+                <option value="">— Seleccioná tu país —</option>
+                <option value="AR">Argentina</option>
+                <option value="BO">Bolivia</option>
+                <option value="BR">Brasil</option>
+                <option value="CL">Chile</option>
+                <option value="CO">Colombia</option>
+                <option value="MX">México</option>
+                <option value="PE">Perú</option>
+                <option value="UY">Uruguay</option>
+                <option value="VE">Venezuela</option>
+                <option value="OTHER">Otro</option>
+              </select>
+            </div>
+
+            <div class="grupo">
+              <label for="vol-area">Área de interés *</label>
+              <select id="vol-area" name="area">
+                <option value="">— Seleccioná un área —</option>
+                <option value="terapia">Apoyo psicológico individual</option>
+                <option value="grupos">Facilitación de grupos</option>
+                <option value="comunidad">Actividades comunitarias</option>
+                <option value="logistica">Logística y coordinación</option>
+                <option value="comunicacion">Comunicación y diseño</option>
+              </select>
+            </div>
+
+            <div class="grupo">
+              <label for="vol-disponibilidad">Disponibilidad semanal *</label>
+              <select id="vol-disponibilidad" name="disponibilidad">
+                <option value="">— Seleccioná —</option>
+                <option value="4">4 horas semanales</option>
+                <option value="8">8 horas semanales</option>
+                <option value="16">16 horas (medio turno)</option>
+                <option value="full">Tiempo completo</option>
+              </select>
+            </div>
+
+            <div class="grupo">
+              <label for="vol-motivacion">¿Por qué querés ser voluntario/a?</label>
+              <textarea id="vol-motivacion" name="motivacion"
+                placeholder="Contanos brevemente tu motivación..."></textarea>
+            </div>
+
+            <button type="button" class="btn btn-verde" id="btn-voluntariado"
+              style="width:100%; text-align:center; display:block;">
+              <i class="fa-solid fa-paper-plane"></i> Enviar inscripción
+            </button>
+
+          </div>
+
+          <div class="mensaje-exito" id="exito-voluntariado">
+            <i class="fa-solid fa-circle-check"></i>
+            <strong>¡Inscripción enviada!</strong>
+            <p>Nos pondremos en contacto dentro de las próximas 48 horas. ¡Gracias por tu compromiso!</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contenedor">
+      <div class="footer-grilla">
+        <div class="footer-marca">
+          <div class="logo-pie">BAUKL<span>Ö</span>TZE</div>
+          <p>Organización humanitaria internacional dedicada al apoyo psicológico
+             de personas refugiadas en todo el mundo desde 2008.</p>
+          <div class="redes-sociales">
+            <a href="#" class="red-social"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Organización</h4>
+          <ul>
+            <li><a href="mision.html">Nuestra Misión</a></li>
+            <li><a href="programas.html">Programas</a></li>
+            <li><a href="impacto.html">Impacto</a></li>
+            <li><a href="historias.html">Historias</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Participar</h4>
+          <ul>
+            <li><a href="voluntariado.html">Voluntariado</a></li>
+            <li><a href="donar.html">Donaciones</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Política de Privacidad</a></li>
+            <li><a href="#">Términos de Uso</a></li>
+            <li><a href="#">Transparencia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-pie">
+        <p>© 2024 Bauklötze. Todos los derechos reservados. ONG registrada en Alemania (VR 14729 B).</p>
+        <p>Hecho con <i class="fa-solid fa-heart"></i> para quienes reconstruyen.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

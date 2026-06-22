@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bauklötze – Contacto</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header>
+    <div class="nav-contenedor">
+      <div class="logo">
+        <a href="index.html">BAUKL<span>Ö</span>TZE</a>
+        <small>Apoyo Psicológico · Personas Refugiadas</small>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="mision.html">Nuestra Misión</a></li>
+          <li><a href="programas.html">Programas</a></li>
+          <li><a href="impacto.html">Impacto</a></li>
+          <li><a href="historias.html">Historias</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
+          <li class="nav-donar"><a href="donar.html">Donar</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="banner-pagina">
+    <div class="contenedor">
+      <span class="etiqueta-blanca"><i class="fa-solid fa-envelope"></i> Contacto</span>
+      <h1>Hablemos</h1>
+      <p>Estamos disponibles para consultas, alianzas institucionales y cualquier inquietud.</p>
+    </div>
+  </div>
+
+  <section class="seccion-blanca">
+    <div class="contenedor">
+      <div class="contacto-layout">
+
+        <!-- Datos -->
+        <div class="contacto-datos">
+          <h2>Información de contacto</h2>
+          <p>
+            Tanto si sos una persona en busca de ayuda, una organización aliada o
+            un medio de comunicación, nuestro equipo responde en menos de 24 horas.
+          </p>
+
+          <div class="items-contacto">
+            <div class="item-contacto">
+              <div class="item-contacto-icono">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div class="item-contacto-texto">
+                <span>Sede Central</span>
+                <p>Friedrichstraße 45, 10117 Berlín, Alemania</p>
+              </div>
+            </div>
+            <div class="item-contacto">
+              <div class="item-contacto-icono">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="item-contacto-texto">
+                <span>Teléfono</span>
+                <p>+49 30 1234 5678</p>
+              </div>
+            </div>
+            <div class="item-contacto">
+              <div class="item-contacto-icono">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="item-contacto-texto">
+                <span>Correo</span>
+                <p>info@bauklotze.org</p>
+              </div>
+            </div>
+            <div class="item-contacto">
+              <div class="item-contacto-icono">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="item-contacto-texto">
+                <span>Horario de atención</span>
+                <p>Lunes a Viernes, 9:00 – 18:00 CET</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:28px;">
+            <p style="font-weight:bold; color:#0D2B45; margin-bottom:6px;">
+              Seguinos en redes:
+            </p>
+            <div class="redes-sociales">
+              <a href="#" class="red-social"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" class="red-social"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" class="red-social"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="red-social"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="form-card">
+          <h3>Envianos un mensaje</h3>
+
+          <div id="form-contacto">
+
+            <div class="form-fila">
+              <div class="grupo">
+                <label for="con-nombre">Nombre *</label>
+                <input type="text" id="con-nombre" name="nombre" placeholder="Tu nombre" />
+              </div>
+              <div class="grupo">
+                <label for="con-apellido">Apellido *</label>
+                <input type="text" id="con-apellido" name="apellido" placeholder="Tu apellido" />
+              </div>
+            </div>
+
+            <div class="grupo">
+              <label for="con-email">Correo electrónico *</label>
+              <input type="email" id="con-email" name="email" placeholder="tu@correo.com" />
+            </div>
+
+            <div class="grupo">
+              <label for="con-asunto">Asunto *</label>
+              <select id="con-asunto" name="asunto">
+                <option value="">— Seleccioná un tema —</option>
+                <option value="info">Solicitar información general</option>
+                <option value="ayuda">Necesito ayuda psicológica</option>
+                <option value="alianza">Propuesta de alianza</option>
+                <option value="prensa">Consulta de prensa</option>
+                <option value="donacion">Consulta sobre donaciones</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="grupo">
+              <label for="con-mensaje">Mensaje *</label>
+              <textarea id="con-mensaje" name="mensaje"
+                placeholder="Escribí tu mensaje aquí..."></textarea>
+            </div>
+
+            <button type="button" class="btn btn-verde" id="btn-contacto"
+              style="width:100%; text-align:center; display:block;">
+              <i class="fa-solid fa-paper-plane"></i> Enviar mensaje
+            </button>
+
+          </div>
+
+          <div class="mensaje-exito" id="exito-contacto">
+            <i class="fa-solid fa-circle-check"></i>
+            <strong>¡Mensaje recibido!</strong>
+            <p>Te responderemos dentro de las próximas 24 horas. ¡Gracias por contactarnos!</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contenedor">
+      <div class="footer-grilla">
+        <div class="footer-marca">
+          <div class="logo-pie">BAUKL<span>Ö</span>TZE</div>
+          <p>Organización humanitaria internacional dedicada al apoyo psicológico
+             de personas refugiadas en todo el mundo desde 2008.</p>
+          <div class="redes-sociales">
+            <a href="#" class="red-social"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="red-social"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Organización</h4>
+          <ul>
+            <li><a href="mision.html">Nuestra Misión</a></li>
+            <li><a href="programas.html">Programas</a></li>
+            <li><a href="impacto.html">Impacto</a></li>
+            <li><a href="historias.html">Historias</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Participar</h4>
+          <ul>
+            <li><a href="voluntariado.html">Voluntariado</a></li>
+            <li><a href="donar.html">Donaciones</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Política de Privacidad</a></li>
+            <li><a href="#">Términos de Uso</a></li>
+            <li><a href="#">Transparencia</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-pie">
+        <p>© 2024 Bauklötze. Todos los derechos reservados. ONG registrada en Alemania (VR 14729 B).</p>
+        <p>Hecho con <i class="fa-solid fa-heart"></i> para quienes reconstruyen.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
